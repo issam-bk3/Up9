@@ -1,0 +1,14 @@
+plotly
+streamlit
+pandas
+numpy
+scikit-learn
+umap-learn
+hdbscan
+shap
+torch
+openpyxl
+bcrypt
+requests
+beautifulsoup4
+lxml
